@@ -1,0 +1,9 @@
+package com.example.HMS.Repositorys;
+
+import com.example.HMS.Models.Doctors;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface DoctorRepository extends JpaRepository<Doctors,Integer> {
+}
